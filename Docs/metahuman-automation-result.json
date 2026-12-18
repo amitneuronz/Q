@@ -1,0 +1,11 @@
+{
+  "audio": "/Game/Feasibility/Audio/test.test",
+  "performance": "/Game/Feasibility/MP_TestDialogue.MP_TestDialogue",
+  "processed_frames": 161,
+  "face_animation": "/Game/Feasibility/AS_MP_TestDialogue.AS_MP_TestDialogue",
+  "face_animation_length_seconds": 5.3333335,
+  "level_sequence": "/Game/Feasibility/LS_MP_TestDialogue.LS_MP_TestDialogue",
+  "performance_contains_animation_data": true,
+  "can_export_animation": true,
+  "automation_script": "scripts/unreal/automate-metahuman-dialogue.py"
+}

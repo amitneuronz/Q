@@ -1,0 +1,1 @@
+"""service: scaffold; implementation pending."""

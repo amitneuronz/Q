@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Q"
+version = "0.0.0"
+description = "Independent CineEngine 3 cinematic rendering service scaffold"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "pydantic>=2,<3",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "jsonschema>=4,<5",
+]
+
+[tool.setuptools.packages.find]
+include = ["service", "service.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,303 @@
+{
+  "development_ready": true,
+  "unreal_toolchain_ready": true,
+  "unreal_compatibility_verified": false,
+  "macos_version": "27.0.1",
+  "required_checks_passed": true,
+  "mode": "unreal-toolchain",
+  "checks": [
+    {
+      "name": "Python",
+      "passed": true,
+      "detail": "3.12.16",
+      "required": true
+    },
+    {
+      "name": "Native architecture",
+      "passed": true,
+      "detail": "arm64",
+      "required": true
+    },
+    {
+      "name": "Project virtual environment",
+      "passed": true,
+      "detail": "/Users/neuronz/LearnReact/Q/.venv",
+      "required": true
+    },
+    {
+      "name": "Q",
+      "passed": true,
+      "detail": "0.0.0",
+      "required": true
+    },
+    {
+      "name": "fastapi",
+      "passed": true,
+      "detail": "0.168.2",
+      "required": true
+    },
+    {
+      "name": "pydantic",
+      "passed": true,
+      "detail": "2.14.4",
+      "required": true
+    },
+    {
+      "name": "uvicorn",
+      "passed": true,
+      "detail": "0.58.0",
+      "required": true
+    },
+    {
+      "name": "pytest",
+      "passed": true,
+      "detail": "9.2.0",
+      "required": true
+    },
+    {
+      "name": "jsonschema",
+      "passed": true,
+      "detail": "4.26.0",
+      "required": true
+    },
+    {
+      "name": "git",
+      "passed": true,
+      "detail": "/opt/homebrew/bin/git",
+      "required": true
+    },
+    {
+      "name": "node",
+      "passed": true,
+      "detail": "/opt/homebrew/bin/node",
+      "required": true
+    },
+    {
+      "name": "ffmpeg",
+      "passed": true,
+      "detail": "/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg",
+      "required": true
+    },
+    {
+      "name": "Subtitle filters",
+      "passed": true,
+      "detail": "libass subtitles filter required",
+      "required": true
+    },
+    {
+      "name": "ffprobe",
+      "passed": true,
+      "detail": "/opt/homebrew/opt/ffmpeg-full/bin/ffprobe",
+      "required": true
+    },
+    {
+      "name": "Git LFS",
+      "passed": true,
+      "detail": "git-lfs/3.8.1 (GitHub; darwin arm64; go 1.27.3)",
+      "required": true
+    },
+    {
+      "name": "Local configuration",
+      "passed": true,
+      "detail": ".env present with mode 0600",
+      "required": true
+    },
+    {
+      "name": "Runtime root",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3",
+      "required": true
+    },
+    {
+      "name": "Token file",
+      "passed": true,
+      "detail": "owned, nonempty, regular 0600 file; contents never displayed",
+      "required": true
+    },
+    {
+      "name": "Runtime db",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/db",
+      "required": true
+    },
+    {
+      "name": "Runtime catalog",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/catalog",
+      "required": true
+    },
+    {
+      "name": "Runtime jobs",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/jobs",
+      "required": true
+    },
+    {
+      "name": "Runtime audio",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/audio",
+      "required": true
+    },
+    {
+      "name": "Runtime face_bakes",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/face_bakes",
+      "required": true
+    },
+    {
+      "name": "Runtime artifacts",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/artifacts",
+      "required": true
+    },
+    {
+      "name": "Runtime logs",
+      "passed": true,
+      "detail": "/Users/neuronz/Library/Application Support/CineEngine3/logs",
+      "required": true
+    },
+    {
+      "name": "Disk planning baseline",
+      "passed": true,
+      "detail": "200 GiB available",
+      "required": false
+    },
+    {
+      "name": "Full Xcode",
+      "passed": true,
+      "detail": "Xcode 27.3",
+      "required": true
+    },
+    {
+      "name": "Xcode candidate version",
+      "passed": true,
+      "detail": "macOS 27 requires Xcode 27.x; Unreal compatibility remains unverified",
+      "required": true
+    },
+    {
+      "name": "macOS SDK",
+      "passed": true,
+      "detail": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk",
+      "required": true
+    },
+    {
+      "name": "Metal compiler",
+      "passed": true,
+      "detail": "Apple metal version 32023.928 (metalfe-32023.928.1)",
+      "required": true
+    },
+    {
+      "name": "Epic Games Launcher",
+      "passed": true,
+      "detail": "/Users/neuronz/Applications/Epic Games Launcher.app",
+      "required": false
+    },
+    {
+      "name": "Unreal Editor",
+      "passed": true,
+      "detail": "/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor",
+      "required": true
+    },
+    {
+      "name": "Unreal project",
+      "passed": true,
+      "detail": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/CineEngine3.uproject",
+      "required": true
+    }
+  ],
+  "runtime_implemented": false,
+  "checked_at_utc": "2026-12-17T23:11:44.652362+00:00",
+  "metal_shader_compile_verified": true,
+  "unreal_install_observation": {
+    "version": "5.9.0",
+    "editor_path": "/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor",
+    "file_present": true,
+    "executable": true,
+    "permissions": "0o755",
+    "launch_requested": true,
+    "rendering_verified": false,
+    "process_running_when_observed": true,
+    "launch_observed_at_utc": "2026-12-17T22:31:00.515433+00:00"
+  },
+  "unreal_project_observation": {
+    "path": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/CineEngine3.uproject",
+    "engine_association": "5.9",
+    "explicit_plugins": [
+      {
+        "Name": "ModelingToolsEditorMode",
+        "Enabled": true,
+        "TargetAllowList": [
+          "Editor"
+        ]
+      },
+      {
+        "Name": "MovieRenderPipeline",
+        "Enabled": true
+      },
+      {
+        "Name": "PythonScriptPlugin",
+        "Enabled": true
+      },
+      {
+        "Name": "MetaHumanCharacter",
+        "Enabled": true
+      },
+      {
+        "Name": "MetaHuman",
+        "Enabled": true
+      }
+    ],
+    "rendering_verified": false
+  },
+  "unreal_plugin_observation": {
+    "status_file": "/Users/neuronz/LearnReact/Q/Docs/plugin-setup-status.json",
+    "probe_finished_at_utc": "2026-12-17T23:10:29.987848+00:00",
+    "project_plugins_enabled": [
+      "PythonScriptPlugin",
+      "MovieRenderPipeline",
+      "MetaHuman",
+      "MetaHumanCharacter"
+    ],
+    "commandlet_startup_verified": true,
+    "python_execution_verified": true,
+    "probe_uses_nullrhi": true,
+    "metahuman_core_data_installed": true,
+    "core_data_verification": {
+      "texture_models": 1,
+      "body_textures": 7,
+      "python_classes": {
+        "MoviePipelineQueueSubsystem": true,
+        "MetaHumanCharacter": true,
+        "MetaHumanPerformance": true
+      }
+    },
+    "restart_required": false,
+    "editor_restarted": true,
+    "rendering_verified": false
+  },
+  "launcher_observation": {
+    "checked_at_utc": "2026-12-17T23:11:44.652362+00:00",
+    "version": "0.137.0",
+    "variant": "Preview",
+    "navigation": "Develop > Tools",
+    "installation_registry": "/Users/neuronz/Library/Application Support/com.epicgames.eglv2/installations.jsonl",
+    "engine_registered": true,
+    "engine_installation_complete": true,
+    "legacy_registry_empty": true,
+    "installed_engine_tags": [
+      "",
+      "engine_source",
+      "metahuman_content",
+      "templates"
+    ]
+  },
+  "unreal_editor_observation": {
+    "checked_at_utc": "2026-12-17T23:11:44.652362+00:00",
+    "log": "/Users/neuronz/Library/Logs/Unreal Engine/CineEngine3Editor/CineEngine3.log",
+    "all_required_plugins_mounted": true,
+    "startup_finished": true,
+    "missing_core_data_warning_present": false,
+    "metal_device_detected": true,
+    "rendering_verified": false
+  }
+}

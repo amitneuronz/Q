@@ -1,0 +1,13 @@
+{
+  "video": "unreal/CineEngine3/Saved/MovieRenders/MetaHumanDialogueFinal/v001/MetaHumanDialogueFinal-1080p-audio.mp4",
+  "resolution": [1920, 1080],
+  "fps": 24,
+  "video_frames": 120,
+  "video_duration_seconds": 5.0,
+  "audio_duration_seconds": 4.992,
+  "audio_codec": "aac",
+  "facial_animation": "/Game/Feasibility/AS_MP_TestDialogue",
+  "sequence": "/Game/Feasibility/Sequences/LS_MetaHumanDialogue",
+  "full_decode_verified": true,
+  "sha256": "4e9d351b39597024b0c83397101f5917bfa7f93d9571a99d68c5f6eb3d0327bb"
+}

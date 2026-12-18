@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.cineengine3.worker</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/caffeinate</string>
+    <string>-i</string>
+    <string>__REPO_ROOT__/.venv/bin/python</string>
+    <string>-m</string>
+    <string>service.worker</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>__REPO_ROOT__</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+    <key>CINE_DATA_DIR</key>
+    <string>__HOME__/Library/Application Support/CineEngine3</string>
+    <key>CINE_TOKEN_FILE</key>
+    <string>__HOME__/Library/Application Support/CineEngine3/api-bearer-token</string>
+    <key>CINE_RENDER_BACKEND</key>
+    <string>unreal</string>
+    <key>CINE_MAX_ACTIVE_RENDERS</key>
+    <string>1</string>
+    <key>CINE_MAX_ACTIVE_AUDIO_JOBS</key>
+    <string>1</string>
+    <key>CINE_ALLOW_CLOUD_AUDIO</key>
+    <string>false</string>
+  </dict>
+
+  <key>LimitLoadToSessionType</key>
+  <string>Aqua</string>
+
+  <key>ProcessType</key>
+  <string>Interactive</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <dict>
+    <key>SuccessfulExit</key>
+    <false/>
+  </dict>
+
+  <key>ThrottleInterval</key>
+  <integer>15</integer>
+
+  <key>ExitTimeOut</key>
+  <integer>30</integer>
+
+  <key>StandardOutPath</key>
+  <string>__HOME__/Library/Application Support/CineEngine3/logs/worker.stdout.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Application Support/CineEngine3/logs/worker.stderr.log</string>
+</dict>
+</plist>

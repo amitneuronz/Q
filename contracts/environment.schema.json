@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CineEngine 3 environment (placeholder)",
+  "description": "Unimplemented contract scaffold. Rejects all inputs until the complete contract is authored.",
+  "not": {}
+}

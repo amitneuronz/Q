@@ -1,0 +1,85 @@
+{
+  "checked_at_utc": "2026-12-17T23:11:44.652362+00:00",
+  "project": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/CineEngine3.uproject",
+  "configured_plugins": {
+    "PythonScriptPlugin": "/Users/Shared/Epic Games/UE_5.9/Engine/Plugins/Experimental/PythonScriptPlugin/PythonScriptPlugin.uplugin",
+    "MovieRenderPipeline": "/Users/Shared/Epic Games/UE_5.9/Engine/Plugins/MovieScene/MovieRenderPipeline/MovieRenderPipeline.uplugin",
+    "MetaHuman": "/Users/Shared/Epic Games/UE_5.9/Engine/Plugins/MetaHuman/MetaHumanAnimator/MetaHuman.uplugin",
+    "MetaHumanCharacter": "/Users/Shared/Epic Games/UE_5.9/Engine/Plugins/MetaHuman/MetaHumanCharacter/MetaHumanCharacter.uplugin"
+  },
+  "backup": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/EnvironmentChecks/plugins-20261217T223259Z/CineEngine3.uproject.before",
+  "probe_project": "/private/tmp/q-core-data-probe-14yk49ja/QCoreDataProbe.uproject",
+  "probe_script": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/EnvironmentChecks/core-data-20261217T230913Z/probe.py",
+  "probe_log": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/EnvironmentChecks/core-data-20261217T230913Z/UnrealCoreDataProbe.log",
+  "restart_required": false,
+  "editor_restarted": true,
+  "plugin_startup_verified": true,
+  "rendering_verified": false,
+  "probe_pid": 93092,
+  "probe_started_at_utc": "2026-12-17T23:09:36.117999+00:00",
+  "probe_exit_code": 0,
+  "commandlet_startup_verified": true,
+  "mounted_plugins": {
+    "PythonScriptPlugin": true,
+    "MovieRenderPipeline": true,
+    "MetaHuman": true,
+    "MetaHumanCharacter": true
+  },
+  "probe_finished_at_utc": "2026-12-17T23:10:29.987848+00:00",
+  "console_log": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/EnvironmentChecks/core-data-20261217T230913Z/probe.stdout.log",
+  "reviewed_at_utc": "2026-12-17T23:11:44.652362+00:00",
+  "probe_uses_nullrhi": true,
+  "python_execution_verified": true,
+  "renderer_initialization_verified": false,
+  "metahuman_core_data_installed": true,
+  "metahuman_core_data_path": "/Users/Shared/Epic Games/UE_5.9/Engine/Plugins/MetaHuman/MetaHumanCharacter/Content/Optional",
+  "metahuman_features_verified": false,
+  "warnings": [],
+  "next_steps": [
+    "In the reopened CineEngine3 project, verify the MetaHuman Creator interface.",
+    "Create one MetaHuman and a short Level Sequence.",
+    "Validate a manual Movie Render Queue render and record evidence in Docs/compatibility.md."
+  ],
+  "launcher_observation": {
+    "checked_at_utc": "2026-12-17T23:01:31.771245+00:00",
+    "version": "0.137.0",
+    "variant": "Preview",
+    "navigation": "Develop > Tools",
+    "installation_registry": "/Users/neuronz/Library/Application Support/com.epicgames.eglv2/installations.jsonl",
+    "engine_registered": true,
+    "engine_installation_complete": true,
+    "legacy_registry_empty": true
+  },
+  "initial_probe": {
+    "checked_at_utc": "2026-12-17T22:32:59.146972+00:00",
+    "probe_project": "/private/tmp/q-plugin-probe-u17bcrmr/QPluginProbe.uproject",
+    "probe_script": "/private/tmp/q-plugin-probe-u17bcrmr/probe.py",
+    "probe_log": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/EnvironmentChecks/plugins-20261217T223259Z/UnrealPluginProbe.log",
+    "console_log": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/EnvironmentChecks/plugins-20261217T223259Z/probe.stdout.log",
+    "probe_pid": 91177,
+    "probe_started_at_utc": "2026-12-17T22:33:21.951319+00:00",
+    "probe_finished_at_utc": "2026-12-17T22:33:43.154929+00:00",
+    "probe_exit_code": 0,
+    "warnings": [
+      "MetaHuman Optional Content folder not found. MetaHuman Creator plugin initialized with limited features."
+    ]
+  },
+  "core_data_verification": {
+    "texture_models": 1,
+    "body_textures": 7,
+    "python_classes": {
+      "MoviePipelineQueueSubsystem": true,
+      "MetaHumanCharacter": true,
+      "MetaHumanPerformance": true
+    }
+  },
+  "editor_observation": {
+    "checked_at_utc": "2026-12-17T23:11:44.652362+00:00",
+    "log": "/Users/neuronz/Library/Logs/Unreal Engine/CineEngine3Editor/CineEngine3.log",
+    "all_required_plugins_mounted": true,
+    "startup_finished": true,
+    "missing_core_data_warning_present": false,
+    "metal_device_detected": true,
+    "rendering_verified": false
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "checked_at_utc": "2026-12-18T01:57:52.910042+00:00",
+  "character": "/Game/Feasibility/Characters/MHC_TestActor.MHC_TestActor",
+  "map": "/Game/Feasibility/Maps/L_FirstMetaHuman.L_FirstMetaHuman",
+  "sequence": "/Game/Feasibility/Sequences/LS_FirstMetaHuman.LS_FirstMetaHuman",
+  "preset": "/Game/Feasibility/Rendering/MRQ_FirstMetaHuman_1080p.MRQ_FirstMetaHuman_1080p",
+  "asset_files": {
+    "character": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Content/Feasibility/Characters/MHC_TestActor.uasset",
+    "map": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Content/Feasibility/Maps/L_FirstMetaHuman.umap",
+    "sequence": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Content/Feasibility/Sequences/LS_FirstMetaHuman.uasset",
+    "preset": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Content/Feasibility/Rendering/MRQ_FirstMetaHuman_1080p.uasset"
+  },
+  "frames": 48,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "stage_prepared": true,
+  "camera_cuts_prepared": true,
+  "high_resolution_textures_downloaded": true,
+  "full_rig_created": true,
+  "character_assembled": true,
+  "character_placed": true,
+  "render_started": true,
+  "rendering_verified": true,
+  "blocking_step": null,
+  "last_auth_observation": "Sign-in confirmed and full rig generated; high-resolution textures available.",
+  "evidence": {
+    "character_creation": "unreal/CineEngine3/Saved/EnvironmentChecks/create-first-metahuman-result.json",
+    "stage_preparation": "unreal/CineEngine3/Saved/EnvironmentChecks/prepare-first-render-result.json",
+    "creator_screenshot": "unreal/CineEngine3/Saved/EnvironmentChecks/metahuman-editor.png",
+    "foreground_screenshot": "unreal/CineEngine3/Saved/EnvironmentChecks/metahuman-foreground.png",
+    "assembly": "unreal/CineEngine3/Saved/EnvironmentChecks/assembly-result.json",
+    "assembly_save": "unreal/CineEngine3/Saved/EnvironmentChecks/assembly-save-result.json",
+    "placement": "unreal/CineEngine3/Saved/EnvironmentChecks/character-placement-result.json",
+    "render_start": "unreal/CineEngine3/Saved/EnvironmentChecks/front-render-result.json"
+  },
+  "rig_request_submitted": true,
+  "automatic_approval_review": {
+    "action": "Request full auto-rigging for MHC_TestActor",
+    "status": "rejected",
+    "reason": "Character data may be sent to Epic external rigging service; explicit user approval is required.",
+    "rejected_request_executed": false,
+    "subsequent_observation": "The earlier rejected request did not run; subsequent user-operated rigging completed and was saved."
+  },
+  "character_window_foreground_verified": true,
+  "assembly_clean": false,
+  "assembly_clean_note": "Initial assembly warnings are retained historically; the two copied animation assets were repaired and saved afterward. A fresh full assembly rerun is not claimed.",
+  "assembly_warnings": [
+    "Cannot break link RerouteNode_1.Value -> Add.C in copied CR_MetaHuman_HeadMovement_IK_Proc",
+    "Provided Skeleton Face_Archetype_Skeleton does not match bound ControlRigObject Face_Archetype_Skeleton in AS_MetaHuman_ARKit_Mapping"
+  ],
+  "animation_verified": true,
+  "cli_gate_passed": false,
+  "video": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/MovieRenders/FirstMetaHuman/v002/FirstMetaHuman-1080p.mp4",
+  "frames_directory": "/Users/neuronz/LearnReact/Q/unreal/CineEngine3/Saved/MovieRenders/FirstMetaHuman/v002/frames",
+  "frame_count_verified": 48,
+  "frame_decode_verified": true,
+  "video_sha256": "1ad443d3d35928d49d4081c1e8572295b7ad3bbb52d9aace683e413321edcb58",
+  "idle_animation_evidence": "unreal/CineEngine3/Saved/MovieRenders/MetaHumanIdle/v002/verification.json",
+  "assembly_repair_evidence": "unreal/CineEngine3/Saved/EnvironmentChecks/animation-repair-result.json",
+  "character_blueprint": "/Game/Feasibility/Assembled/TestActor/TestActor/BP_TestActor.BP_TestActor",
+  "render_execution": "MoviePipelinePIEExecutor in the open editor",
+  "visual_observation": "Front-facing full-body static A-pose in default underwear, bald, bright studio lighting; no animation or lip sync.",
+  "texture_processing_authorization": "User explicitly approved Epic texture processing for MHC_TestActor in chat; texture sources were already available at resume."
+}
