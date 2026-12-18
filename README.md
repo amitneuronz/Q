@@ -73,3 +73,13 @@ python scripts/check-environment.py
 
 See [macOS setup and current status](Docs/setup-macos.md) for recreation steps and
 the remaining Xcode/Unreal installation work.
+
+## Unreal project checkout
+
+The Unreal project descriptor is at `unreal/CineEngine3/CineEngine3.uproject` and
+targets Unreal Engine 5.9.0. This repository push contains the descriptor and
+configuration/code only; private MetaHuman `Content/` assets remain local and are
+not pushed. On a new machine, install the matching Unreal Engine version, clone
+the repository, supply the project Content separately, then open the `.uproject`.
+Generated `Saved/`, `Intermediate/`, and `DerivedDataCache/` directories are
+intentionally excluded.
